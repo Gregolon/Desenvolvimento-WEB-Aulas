@@ -25,6 +25,3 @@ dist-ssr
 
 # Variáveis secretas (nunca commitar)
 .env
-
-# Local Netlify folder
-.netlify
