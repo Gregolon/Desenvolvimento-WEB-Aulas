@@ -1,0 +1,33 @@
+.site-footer {
+  padding-block: 2.5rem;
+  background: var(--bg-color);
+  border-top: 1px solid #e4e4e4;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.footer-copy {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--second-text-color);
+  font-size: var(--fs-sm);
+}
+
+@media (width >= 1280px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

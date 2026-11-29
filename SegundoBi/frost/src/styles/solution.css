@@ -1,0 +1,13 @@
+#solution .section-header p:not(.section-tag) {
+  color: var(--second-text-color);
+}
+
+#solution .section-header strong {
+  color: var(--primary-color);
+  font-weight: var(--fw-bold);
+}
+
+.solution-grid {
+  width: 100%;
+  gap: 2rem;
+}

@@ -1,0 +1,100 @@
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 20rem));
+  justify-content: center;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2.5rem 1.5rem;
+  background: var(--light-gray);
+  border-radius: 1.5rem;
+  box-shadow: rgba(58, 68, 78, 0.2) 0px 12px 24px;
+}
+
+.pricing-card.premium {
+  padding-top: 3.5rem;
+  border: solid 0.2rem var(--primary-color);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -0.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.5rem 1.5rem;
+  background: var(--primary-color);
+  color: var(--light-text-color);
+  font-size: 0.75rem;
+  font-weight: var(--fw-md);
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom-left-radius: 1.5rem;
+  border-bottom-right-radius: 1.5rem;
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.plan h3 {
+  font-size: 1.25rem;
+}
+
+.plan p {
+  color: var(--second-text-color);
+}
+
+.premium .plan h3 {
+  color: var(--primary-color);
+}
+
+.price {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+}
+
+.price h2 {
+  font-size: var(--fs-xl);
+}
+
+.price p {
+  color: var(--second-text-color);
+  padding-bottom: 0.25rem;
+}
+
+.pricing-divider {
+  height: 1.5px;
+  border: none;
+  background: var(--primary-color);
+  margin-block: 0.5rem;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feature svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.feature span {
+  color: var(--second-text-color);
+}

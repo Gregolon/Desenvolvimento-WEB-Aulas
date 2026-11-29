@@ -10,9 +10,30 @@
   margin-right: 2.875rem;
 }
 
+.site-header {
+  position: relative;
+  z-index: 3;
+  background: var(--light-gray);
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.btn-wrapper {
+  background: none;
+  border: 0;
+  display: inline-flex;
+}
+
+.header-cta {
+  width: 10.5rem;
+}
+
+.site-logo {
+  width: 9.5rem;
+  height: auto;
+}
+
 .mobile-menu {
   display: initial;
-  z-index: 3;
 }
 
 .mobile-menu-content {
@@ -24,6 +45,7 @@
   width: 100vw;
   height: 100vh;
   background: var(--bg-color);
+  z-index: 4;
 }
 
 .mobile-menu-content ul {
@@ -40,19 +62,22 @@
 }
 
 @media (width >= 1280px) {
-  header {
-    position: relative;
-    z-index: 1;
+  .site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    background: transparent;
+    border-bottom: none;
   }
 
-  nav > img {
-    display: initial;
+  .site-logo {
+    width: 220px;
+    height: auto;
   }
 
-  .mobile-menu {
-    display: none;
-  }
-
+  .mobile-menu,
   .mobile-menu-content {
     display: none;
   }
